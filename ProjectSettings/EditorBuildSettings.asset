@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Course/Scenes/Lab08_UI.unity
     guid: 5e3120edd4ac3044989d71e9ea26fe4b
+  - enabled: 1
+    path: Assets/_Course/Scenes/Lab09_AssetPipeline.unity
+    guid: 76b8b7fa7cebc814384c43769bbb7592
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

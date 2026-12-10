@@ -516,7 +516,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b96d1d462f05c8a4f9b9d20a4a455bce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneNavigation
-  gameplayScene: Lab08_UI
+  gameplayScene: Lab09_AssetPipeline
 --- !u!224 &556789955
 RectTransform:
   m_ObjectHideFlags: 0
